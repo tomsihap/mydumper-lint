@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/tomsihap/mydumper-lint/compare/v0.1.0...v0.1.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump the Go toolchain to 1.26.12 ([#23](https://github.com/tomsihap/mydumper-lint/issues/23)) ([432f197](https://github.com/tomsihap/mydumper-lint/commit/432f1977f588cbcb2c72fde9af625c30f7182119))
+
 ## 0.1.0 (2026-09-30)
 
 

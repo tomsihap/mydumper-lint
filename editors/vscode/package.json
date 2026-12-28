@@ -2,7 +2,7 @@
   "name": "mydumper-lint",
   "displayName": "mydumper-lint",
   "description": "Lint and fix mydumper and myloader configuration files (.cnf) as you type: what mydumper really does with them, and how to fix them.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "tomsihap",
   "license": "Apache-2.0",
   "repository": {
