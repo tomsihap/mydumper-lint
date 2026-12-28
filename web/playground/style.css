@@ -262,6 +262,22 @@ td .bad { color: var(--bad); }
 .copyable pre { flex: 1; margin: 0; padding: 8px 10px; background: var(--code-bg); border-radius: 6px; overflow-x: auto; }
 .muted { color: var(--muted); font-size: 13px; }
 
+.sponsors { padding: 0 24px 24px; }
+.sponsors h2 { margin: 0 0 8px; font-size: 15px; }
+.sponsor {
+  display: flex;
+  gap: 16px 28px;
+  align-items: center;
+  max-width: 480px;
+  padding: 20px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.sponsor-logo { flex: none; }
+.sponsor-logo img { display: block; }
+.sponsor p { margin: 0; }
+
 .toast {
   position: fixed;
   bottom: 20px;
@@ -277,6 +293,11 @@ td .bad { color: var(--bad); }
 @media (max-width: 900px) {
   main { grid-template-columns: minmax(0, 1fr); padding: 12px 16px 16px; }
   .top { padding: 12px 16px; }
+  .sponsors { padding: 0 16px 16px; }
   .editor { height: 50vh; }
   .panel { max-height: none; }
+}
+
+@media (max-width: 480px) {
+  .sponsor { flex-direction: column; align-items: flex-start; }
 }
