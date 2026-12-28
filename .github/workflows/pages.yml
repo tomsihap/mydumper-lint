@@ -57,6 +57,7 @@ jobs:
           mkdir -p _site
           cp web/playground/index.html web/playground/style.css web/playground/app.js \
              web/playground/examples.js web/playground/wasm_exec.js web/playground/mydumper-lint.wasm _site/
+          cp -r web/playground/sponsors _site/
 
       - name: Upload the site
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

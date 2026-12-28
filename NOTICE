@@ -32,3 +32,10 @@ go.yaml.in/yaml/v3
 
 The YAML decoder is licensed under the MIT and Apache 2.0 licenses; see its
 LICENSE and NOTICE files in the module source.
+
+web/playground/sponsors/
+------------------------
+
+The sponsors' names and logos shown on the playground belong to their owners,
+who provide them to identify the sponsor. The Apache License, Version 2.0 does
+not apply to them.
